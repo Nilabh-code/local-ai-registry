@@ -1,11 +1,11 @@
 {
   "files": {
     "catalog.json": {
-      "bytes": 1533480,
-      "cards": 92,
-      "recipes": 504,
+      "bytes": 1541954,
+      "cards": 93,
+      "recipes": 505,
       "schema": "local-ai-registry/catalog/4",
-      "sha256": "6f21e4570db9149032f6f26a4ea9c978751fd82fc08bd3ddd722c6e7df8fd888"
+      "sha256": "1514ec0973cd2e5b3fbda132f3d9c105130e50c81509383ffdee30372300cdeb"
     },
     "hardware.json": {
       "bytes": 181342,
@@ -20,14 +20,14 @@
       "sha256": "243a23c5e5dbd34f056516fa0695c47b1e0bfe1d3b5aa7d54c785086a000ce35"
     },
     "plugin/v3/recipes.json": {
-      "bytes": 345655,
-      "cards": 57,
-      "recipes": 200,
+      "bytes": 350161,
+      "cards": 58,
+      "recipes": 201,
       "schema": "omarchy-local-ai/recipes/3",
-      "sha256": "0ecfc7735d8942fe03ee83f1d6417d7c54693a7e987bd26fb48dfc4c624e2b55"
+      "sha256": "678bb1c8f382b408b14a1dea32f38566fbf8a651937a806b36100431b5785994"
     }
   },
-  "id": "927b78a47f1f06435b524fe2a05a155a1d20eba57509e515666d16ec2bbbcfe2",
+  "id": "d9a861fe306e59bd13a75fbaeaea1b673f0415349e65d1722e8dea77f1c0ff32",
   "policy": {
     "age_as_of": "2026-12-18",
     "max_age_days": 240,
